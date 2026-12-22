@@ -62,8 +62,8 @@ Key Learning Outcomes
 
 Project Files
 
-- "Blinkit_Analysis.ipynb" – Jupyter Notebook containing the complete Python analysis, data cleaning, KPI calculations, and visualizations.
-- "Blinkit_Raw_Data.csv" – Original dataset (if included).
+- "Blinkit Analysis using Python.ipynb" – Jupyter Notebook containing the complete Python analysis, data cleaning, KPI calculations, and visualizations.
+- "blinkit_data.csv" – Original dataset used for the Blinkit sales analysis
 
 Conclusion
 
